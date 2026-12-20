@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://lovenzabrand.github.io/video-index/sitemap.xml
+Sitemap: https://lovenzabrand.github.io/video-index/video-sitemap.xml
